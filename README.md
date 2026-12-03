@@ -35,7 +35,7 @@ and care a lot about UI that feels good to poke at.
 
 ### where I've been
 
-~8 years as a senior web developer at [Ever.Ag](https://ever.ag), building **[FieldAlytics](https://ever.ag/agribusiness/fieldalytics)** — a digital agronomy SaaS for retailers, co-ops, and crop consultants. Vue, JavaScript, Python, PostgreSQL, and shipping into a product people relied on every season.
+~8 years as a senior web developer at [Ever.ag](https://ever.ag), building **[FieldAlytics](https://ever.ag/agribusiness/fieldalytics)** — a digital agronomy SaaS for retailers, co-ops, and crop consultants. Vue, JavaScript, Python, PostgreSQL, and shipping into a product people relied on every season.
 
 These days I also build client sites through **[CornerPost](https://www.cpostmarketing.com/)** — WordPress, branding, and the web side of helping businesses show up clearly online.
 
